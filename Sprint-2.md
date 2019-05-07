@@ -12,6 +12,7 @@ Servo s1,s2,s3;
 void setup()
 
 {
+
 s1.attach(3);
 
 s2.attach(4);
