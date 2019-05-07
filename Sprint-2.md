@@ -50,5 +50,7 @@ s3.write(120);
 delay(250);
 
 }
+## Sub-System Photo
+![](https://user-images.githubusercontent.com/46989563/57308804-d0648080-709b-11e9-81d3-4e84754c5898.jpg)
 
 
